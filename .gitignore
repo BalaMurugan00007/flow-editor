@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build Output
+dist
+dist-ssr
+build
+
+# Local Environment & Secrets
+*.local
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Databases (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
